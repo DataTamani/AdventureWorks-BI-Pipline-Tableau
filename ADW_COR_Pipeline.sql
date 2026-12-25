@@ -53,7 +53,7 @@ LEFT JOIN ADW_RAW.RAW_TERRITORIES    t  ON s.TerritoryKey          = t.SalesTerr
 WHERE s.METADATA$ACTION = 'INSERT'; 
 
 
--- 5. On active la Task (comme dans le script de ton prof)
+-- 5. On active la Task 
 ALTER TASK TASK_COR_LOAD RESUME;
 
 -- 6. On vérifie son état
